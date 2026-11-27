@@ -76,7 +76,7 @@ personality-quiz/
 
 1. **Клонировать репозиторий**  
    ```bash
-   git clone https://github.com/your-username/personality-quiz.git
+   git clone https://github.com/Matthew-Guba/personality-quiz.git
    cd personality-quiz
    ```
 
