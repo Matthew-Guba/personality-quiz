@@ -1,4 +1,4 @@
-https://github.com/user-attachments/assets/c18508f6-1243-49dc-a085-3a59b4235196
+https://github.com/user-attachments/assets/56c4a971-020c-4a27-a5f0-d7c6e05228e8
 # Personality Quiz  
 
 ## Описание проекта  
